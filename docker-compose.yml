@@ -1,0 +1,11 @@
+services:
+  dashboard:
+    build: ./server
+    ports:
+      - "3000:3000"
+    environment:
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
+      - GITHUB_ORG=yellow-house-studio
+      - GITHUB_REPO=studywise-api
+      - PORT=3000
+    restart: unless-stopped
